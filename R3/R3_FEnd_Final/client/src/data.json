@@ -1,0 +1,44 @@
+{
+  "boards": [
+    {
+      "name": "3130",
+      "isActive" : false,
+      "columns": [
+        {
+          "name": "Todo",
+          "tasks": [
+            {
+              "title": "Set up login page",
+              "status": "Todo"
+            },
+            {
+              "title": "Set up react",
+              "description": "Refer to Lab content",
+              "status": "Todo"     
+            }
+          ]
+        },
+        {
+          "name": "Doing",
+          "tasks": [
+            {
+              "title": "Set up database",
+              "description": "",
+              "status": "Doing"
+            }
+          ]
+        },
+        { 
+          "name": "Done",
+          "tasks": [
+            
+            {
+              "title": "Set up the project",
+              "status": "Done"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

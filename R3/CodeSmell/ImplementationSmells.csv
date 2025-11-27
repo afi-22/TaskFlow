@@ -1,0 +1,27 @@
+Project Name,Package Name,Type Name,Method Name,Implementation Smell,Cause of the Smell,Method start line no,Justification 
+group13,com0.trello,WorkspaceTest,testAddBoardToWorkspace,Magic Number,The method contains a magic number: 2,85,The number is provided to test the functionality of the function.
+group13,com0.trello,WorkspaceTest,testDeleteBoardToWorkspace_BoardNotAssociated,Magic Number,The method contains a magic number: 10,111,The number is provided to test the functionality of the function.
+group13,com0.trello,WorkspaceTest,testDeleteBoardToWorkspace_BoardAssociated,Magic Number,The method contains a magic number: 10,131,The number is provided to test the functionality of the function.
+group13,com0.trello,UserTest,testUpdatePassword_CorrectAnswer,Magic Number,The method contains a magic number: 2L,51,The number is provided to test the functionality of the function.
+group13,com0.trello,UserTest,testUpdatePassword_CorrectAnswer,Magic Number,The method contains a magic number: 2L,51,The number is provided to test the functionality of the function.
+group13,com0.trello,UserTest,testUpdatePassword_CorrectAnswer,Magic Number,The method contains a magic number: 2L,51,The number is provided to test the functionality of the function.
+group13,com0.trello,UserTest,testUpdatePassword_IncorrectAnswer,Magic Number,The method contains a magic number: 2L,73,The number is provided to test the functionality of the function.
+group13,com0.trello,UserTest,testUpdatePassword_IncorrectAnswer,Magic Number,The method contains a magic number: 2L,73,The number is provided to test the functionality of the function.
+group13,com0.trello,UserTest,testUpdatePassword_UserNotFound,Magic Number,The method contains a magic number: 2L,94,The number is provided to test the functionality of the function.
+group13,com0.trello.model,Tasks,Tasks,Long Parameter List,The method has 12 parameters.,124,
+group13,com0.trello.model,User,User,Long Parameter List,The method has 8 parameters.,88,These parameters are required for the constructor to be initialized. 
+group13,com0.trello.model,Member,Member,Long Parameter List,The method has 6 parameters.,70,These parameters are required for the constructor to be initialized. 
+group13,com0.trello.model,Workspace,Workspace,Long Parameter List,The method has 5 parameters.,62,These parameters are required for the constructor to be initialized. 
+group13,com0.trello.model,User,User,Long Parameter List,The method has 6 parameters.,71,
+group13,com0.trello.model,Member,Member,Long Parameter List,The method has 6 parameters.,70,These parameters are required for the constructor to be initialized. 
+group13,com0.trello.model,Workspace,Workspace,Long Parameter List,The method has 5 parameters.,62,These parameters are required for the constructor to be initialized. 
+group13,com0.trello.model,User,User,Long Parameter List,The method has 8 parameters.,94,These parameters are required for the constructor to be initialized. 
+group13,com0.trello.model,Member,Member,Long Parameter List,The method has 6 parameters.,70,These parameters are required for the constructor to be initialized. 
+group13,com0.trello.model,Workspace,Workspace,Long Parameter List,The method has 5 parameters.,67,These parameters are required for the constructor to be initialized. 
+group13,com0.trello.service,TasksService,createTasks,Long Statement,"The length of the statement ""Board board=boardsRepository.findById(requestBody.getBoard()).orElseThrow(() -> new NotFoundException(""BoardsId Not Found""));"" is 125.",33,comment out 
+group13,com0.trello.service,TasksService,createTasks,Long Statement,"The length of the statement ""Workspace workspace=workSpaceRepository.findById(requestBody.getWorkspace()).orElseThrow(() -> new NotFoundException(""Workspace Not Found""));"" is 141.",33,comment out 
+group13,com0.trello.service,TasksService,createTasks,Long Statement,"The length of the statement ""User assignedTo=userRepository.findById(requestBody.getAssignedTo()).orElseThrow(() -> new NotFoundException(""userId Not Found""));"" is 130.",33,comment out 
+group13,com0.trello.service,TasksService,createTasks,Long Statement,"The length of the statement ""User assignedBy=userRepository.findById(requestBody.getCreatedBy()).orElseThrow(() -> new NotFoundException(""userId Not Found""));"" is 129.",33,comment out 
+group13,com0.trello.service,WorkspaceServiceImpl,deleteWorkspace,Long Statement,"The length of the statement ""Workspace existingWorkspace=workspaceRepository.findById(workspaceId).orElseThrow(() -> new EntityNotFoundException(""Workspace with ID "" + workspaceId + "" not found""));"" is 168.",30,refactored
+group13,com0.trello.service,WorkspaceServiceImpl,deleteBoardToWorkspace,Long Statement,"The length of the statement ""Workspace workspace=workspaceRepository.findById(workspaceId).orElseThrow(() -> new EntityNotFoundException(""Workspace with ID "" + workspaceId + "" not found""));"" is 160.",58,refactored
+group13,com0.trello.service,WorkspaceServiceImpl,deleteBoardToWorkspace,Long Statement,"The length of the statement ""Board board=boardRepository.findById(boardId).orElseThrow(() -> new EntityNotFoundException(""Board with ID "" + boardId + "" not found""));"" is 136.",58,refactored

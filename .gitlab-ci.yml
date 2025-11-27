@@ -1,0 +1,17 @@
+image: maven:latest
+
+stages:
+  - build
+  - test
+
+build:
+  stage: build
+  script:
+    - cd R3/R3_BEnd_Final
+    - mvn clean compile
+
+test:
+  stage: test
+  script:
+    - cd R3/R3_BEnd_Final
+    - mvn clean test
